@@ -3,5 +3,5 @@
   La aplicación puede usarla cualquiera que lo necesite, se tendrá que poner en contacto con el administrador y éste le otorgará su nombre de usuario con 
   una password, en función del rol que tenga en la aplicación.
 
-#¿Cómo puedo acceder a ella?
+##¿Cómo puedo acceder a ella?
  
