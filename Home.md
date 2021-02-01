@@ -4,7 +4,9 @@
   una password, en función del rol que tenga en la aplicación.
 
 <h2>¿Cómo puedo acceder a ella?</h2><br/>
-   Haciendo doble click sobre la aplicación<br>![](https://github.com/susanacalvo/GestionCarrera/blob/master/img1.png)<br/><br/>
+   Haciendo doble click sobre la aplicación<br>
+<img src="https://github.com/susanacalvo/GestionCarrera/blob/master/img1.png"/><br/>
+
 <p>Se nos desplegará el inicio de la aplicación y el login</p><br/>
 <img src="https://github.com/susanacalvo/GestionCarrera/blob/master/img2.png" width="500" height="500"/><br/>
 <img src="https://github.com/susanacalvo/GestionCarrera/blob/master/login.png" width="270" height="350"/>
