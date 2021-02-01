@@ -4,4 +4,4 @@
   una password, en función del rol que tenga en la aplicación.
 
 ##¿Cómo puedo acceder a ella?
- 
+   Haciendo doble click sobre la aplicación
